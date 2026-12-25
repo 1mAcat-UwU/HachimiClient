@@ -37,6 +37,6 @@ This project is provided "as is", without warranty of any kind, express or impli
 
 This project is licensed under the GNU General Public License v3.0 (GPLv3).
 
-See the `LICENSE` file in the repository root for the full license text.
+See [LICENSE](LICENSE) for the full license text.
 
 SPDX-License-Identifier: GPL-3.0-only
