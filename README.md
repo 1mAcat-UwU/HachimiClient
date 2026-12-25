@@ -21,6 +21,10 @@ A Minecraft Fabric client mod maintained from the HachimiClient v2.0 source code
 
 Configuration is stored under the `Hachimi/` directory. Existing configurations from the original Hachimi client can be reused.
 
+## Source
+
+Maintained from [NewWor1d/openHachimi-1.21.11](https://github.com/NewWor1d/openHachimi-1.21.11).
+
 ## Author
 
 1mAcat
