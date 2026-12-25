@@ -2,7 +2,7 @@
 
 A Minecraft Fabric client mod maintained from the HachimiClient v2.0 source code.
 
-![icon](docs/logo.png)
+![icon](.docs/logo.png)
 
 ## Requirements
 
